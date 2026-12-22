@@ -1,0 +1,15 @@
+# Sambav scan targets — one per line.
+# Supports: host, host:port, IPv4 CIDR, IPv4 ranges, smb://host:port
+# Lines starting with # are ignored.
+
+# Single hosts
+192.168.1.10
+192.168.1.20:445
+smb://192.168.1.30
+
+# Subnet (IPv4 CIDR; /16 or narrower)
+192.168.1.0/24
+
+# IPv4 ranges
+10.0.0.1-20
+10.0.1.10-10.0.1.50

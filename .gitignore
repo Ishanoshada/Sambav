@@ -1,0 +1,14 @@
+# Build outputs
+/dist/
+/sambav
+/sambav.exe
+/sambav-linux
+*.exe
+*.test
+*.out
+*.bin
+
+# Local scan files
+/targets.txt
+/output.txt
+*.tsv
